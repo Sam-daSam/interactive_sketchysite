@@ -202,12 +202,13 @@ body {
 
 }
 
-@media (max-width:300px) {
+@media (max-width:700px) {
 
     section{
     display: flex;
     flex-direction: row;
 	flex-wrap: wrap;
+    padding: 2%;
     }
     .articleimg {
          display: flex;
@@ -216,4 +217,18 @@ body {
 background-color: none;
 max-width: 60%;
     }
+    .mabuttons{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        padding: 2%;
+        position: relative;
+        left: 25%;
+        right: 25%;
+ 
+
+
+
+    }
+
 }    
