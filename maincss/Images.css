@@ -2,7 +2,7 @@
 .greet {
 position: relative;
  width:75%;
- height:150%;
+ height:120%;
 left:250px;
 bottom: -25px;
 
@@ -21,4 +21,22 @@ bottom: -25px;
      height: 100%;
      padding: 1%;
 
+}
+
+.zzz{
+    width:20%;
+    display: flex;
+    position: absolute;
+    right: 5%;
+    top: 25%;
+    z-index:100;
+    
+
+}
+
+.clikhere{
+
+    display: flex;
+    position: relative;
+  
 }
